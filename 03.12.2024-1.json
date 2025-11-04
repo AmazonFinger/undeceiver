@@ -1,0 +1,25 @@
+{
+    "name": "Sally Garza",
+    "age": 52,
+    "address": {
+        "street": "Rodriguez Path",
+        "city": "Mitchellhaven",
+        "state": "Iowa",
+        "zip": "98182"
+    },
+    "contact": {
+        "phone": "822-961-7779x55360",
+        "servicePhone": "800934933"
+    },
+    "birthday": "1973-24-09",
+    "ip": "128.100.70.36",
+    "foo": "bar",
+    "profile": {
+        "about": "At page road car note firm. Yard watch tell coach discover difference.\nMention pass eat his former meeting. Quite with hope force such. Drive involve career medical down.",
+        "bio": "House candidate perform detail great. Apply thus I hope bit make. Along both right why total pick.\nWhich energy always. About them if clear door news. Near picture onto fear during lose."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
