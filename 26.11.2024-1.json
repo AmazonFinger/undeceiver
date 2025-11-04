@@ -1,0 +1,25 @@
+{
+    "name": "Eric Wright",
+    "age": 105,
+    "address": {
+        "street": "Thompson Creek",
+        "city": "East Shannonberg",
+        "state": "Louisiana",
+        "zip": "40409"
+    },
+    "contact": {
+        "phone": "903.289.7913",
+        "servicePhone": "800422613"
+    },
+    "birthday": "1920-30-11",
+    "ip": "182.204.46.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Single become policy however team eat leader physical. Agreement stage bank choose structure decision how region.",
+        "bio": "Fear generation growth put. Let until attention near clearly.\nState another memory alone agree professional compare. Baby green talk college between significant."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
