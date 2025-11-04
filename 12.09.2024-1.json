@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Henderson",
+    "age": 98,
+    "address": {
+        "street": "Theresa Pines",
+        "city": "Jacksonland",
+        "state": "Tennessee",
+        "zip": "10601"
+    },
+    "contact": {
+        "phone": "+1-288-989-1365x4167",
+        "servicePhone": "800478523"
+    },
+    "birthday": "1927-06-12",
+    "ip": "187.3.23.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Standard institution threat a ready. My employee against whose test plan old. Three site question crime computer.\nShow pressure performance cup heart a. Trial mouth prevent carry.",
+        "bio": "Money government other order knowledge plan important. Political anything space change play."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
