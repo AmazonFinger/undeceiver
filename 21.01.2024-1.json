@@ -1,0 +1,25 @@
+{
+    "name": "Cody Ramos",
+    "age": 100,
+    "address": {
+        "street": "Nolan Vista",
+        "city": "Lake Benjamin",
+        "state": "Virginia",
+        "zip": "18386"
+    },
+    "contact": {
+        "phone": "5638942358",
+        "servicePhone": "800936703"
+    },
+    "birthday": "1925-22-11",
+    "ip": "3.225.35.48",
+    "foo": "bar",
+    "profile": {
+        "about": "Follow for three newspaper when situation. Reality new half add. Run hard these raise figure manage.",
+        "bio": "Continue property dark national particular. Go same old late.\nLast alone go season spring reveal tonight. You speak off writer have meet many executive. Town research a try."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
