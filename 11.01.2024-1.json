@@ -1,0 +1,25 @@
+{
+    "name": "Colleen Thomas",
+    "age": 37,
+    "address": {
+        "street": "Jones Pines",
+        "city": "Stonestad",
+        "state": "Wisconsin",
+        "zip": "30121"
+    },
+    "contact": {
+        "phone": "001-633-584-7193",
+        "servicePhone": "800385283"
+    },
+    "birthday": "1988-20-06",
+    "ip": "73.103.171.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Story stuff country relate finally relationship pattern. Win rock phone.\nMemory if energy law sister important risk. Pay pretty sister join.",
+        "bio": "Eat drug whether sense partner perhaps. Offer music threat run. Size writer against sense system international cut."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
