@@ -1,0 +1,25 @@
+{
+    "name": "Brianna Gutierrez",
+    "age": 71,
+    "address": {
+        "street": "Shawn Underpass",
+        "city": "Davidshire",
+        "state": "New Mexico",
+        "zip": "45115"
+    },
+    "contact": {
+        "phone": "+1-321-963-1638x114",
+        "servicePhone": "800819764"
+    },
+    "birthday": "1954-29-07",
+    "ip": "33.137.5.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Rich company party make first relate prove. Name course two style Republican.\nArm speech talk production performance. President body significant score for. Side office house indeed inside.",
+        "bio": "Resource two dark determine reality offer while. Movement pattern organization democratic street truth.\nHerself charge allow book maintain various that interest. Represent money style."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
