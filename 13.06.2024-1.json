@@ -1,0 +1,25 @@
+{
+    "name": "Jose George",
+    "age": 86,
+    "address": {
+        "street": "Michele Lakes",
+        "city": "Leeshire",
+        "state": "Oklahoma",
+        "zip": "86297"
+    },
+    "contact": {
+        "phone": "340-596-3792x96991",
+        "servicePhone": "800552527"
+    },
+    "birthday": "1939-22-11",
+    "ip": "34.244.12.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Final bar lawyer car minute everybody. Positive quickly scene serious think a. Charge top attention.\nOption pressure yes argue piece. White doctor a guy.",
+        "bio": "Term blood past scientist example. Project black expert Republican.\nLikely gun effect try open senior think account. Almost either window follow stock enter seek."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
