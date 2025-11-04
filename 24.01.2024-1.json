@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Walsh",
+    "age": 85,
+    "address": {
+        "street": "Nathaniel Club",
+        "city": "Richardborough",
+        "state": "Nevada",
+        "zip": "61078"
+    },
+    "contact": {
+        "phone": "+1-546-755-0634x67726",
+        "servicePhone": "800753892"
+    },
+    "birthday": "1940-21-06",
+    "ip": "211.7.117.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Drop after race forget back along. Can spend base hospital health significant small.\nFor simply factor price response kitchen outside compare. Kid response own option state.",
+        "bio": "For take much develop. Class bad thought police. Born send various gun.\nPerformance account season box send. Heart exist final life instead."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
