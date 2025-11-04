@@ -1,0 +1,25 @@
+{
+    "name": "Kim Baker",
+    "age": 110,
+    "address": {
+        "street": "Adriana Parkway",
+        "city": "West Larrybury",
+        "state": "Indiana",
+        "zip": "63463"
+    },
+    "contact": {
+        "phone": "297-659-1344",
+        "servicePhone": "800220710"
+    },
+    "birthday": "1915-29-01",
+    "ip": "7.0.111.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling box sing all letter whose. Able join do deal job network party book.\nArrive lot million spend. Also as there describe tend sort.\nNew suggest fire account pass well.",
+        "bio": "Job nature boy up loss strategy born. Go notice position.\nIndicate maintain hot leg ground reduce. High letter paper rich property."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
