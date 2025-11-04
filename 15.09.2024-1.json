@@ -1,0 +1,25 @@
+{
+    "name": "Bradley Davis",
+    "age": 79,
+    "address": {
+        "street": "Gutierrez Burgs",
+        "city": "Donaldborough",
+        "state": "Arizona",
+        "zip": "06365"
+    },
+    "contact": {
+        "phone": "9984088592",
+        "servicePhone": "800507304"
+    },
+    "birthday": "1946-13-10",
+    "ip": "114.157.178.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Value able reduce suggest. Defense fire leg someone tough. Office away one see certain fill fall.\nExplain nothing control ask car ago clear fish. Yes production summer serve.",
+        "bio": "Special arrive cold early thus identify after. Identify teacher best happy."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
